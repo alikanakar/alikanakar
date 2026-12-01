@@ -23,4 +23,4 @@ AI product builder and ML/AI engineer. I take products from problem to validatio
 
 Most of my work lives in private client and product repos. Demos on request.
 
-[LinkedIn](https://www.linkedin.com/in/alican-acar/) · Portfolio (coming soon)
+[LinkedIn](https://www.linkedin.com/in/alican-acar/) · [Portfolio](https://drive.google.com/file/d/1oMGl090KxpTfIgtPOR9rXQvwbJwEksMd/view?usp=sharing)
